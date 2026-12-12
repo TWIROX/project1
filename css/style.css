@@ -91,7 +91,6 @@ img {
 }
 
 /* Startpagina */
-/* Blok rechts: zo breed als de naam, de foto vult die breedte */
 #profiel {
     float: right;
     width: min-content;
@@ -141,7 +140,7 @@ img {
     clear: both;
     text-align: center;
     padding-top: 20px;
-    padding-right: 345px;  /* breedte van de foto: kaarten centreren links ervan */
+    padding-right: 345px; 
 }
 
 .kaart {
@@ -176,7 +175,7 @@ img {
 
 .fotokolom {
     width: 16%;
-    margin-top: 25px;  /* zelfde bovenmarge als .blok: foto start op kaarthoogte */
+    margin-top: 25px; 
     margin-right: 2%;
 }
 
@@ -196,19 +195,100 @@ img {
 
 /* CV */
 .half {
-    width: 48%;
+    width: 49%;
     margin-right: 1%;
 }
 
+.half + .half {
+    margin-right: 0;
+}
+
+/* Tijdlijn: */
 .tijdlijn {
-    margin: 0;
+    margin: 15px 0 0 0;
     padding-left: 0;
     list-style: none;
 }
 
 .tijdlijn li {
-    padding: 6px 0 6px 14px;
-    border-left: 4px solid #F2B84B;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 23%;
+    margin-right: 1.5%;
+}
+
+
+.stap {
+    margin-bottom: 15px;
+    padding-top: 12px;
+    font-size: 16px;
+    border-top: 4px solid #F2B84B;
+}
+
+.nu {
+    border-top-color: #1F4E66; 
+}
+
+/* Werkervaring:  */
+.ervaring {
+    margin-top: 25px;
+    padding-left: 18px;
+    border-left: 2px solid #9DB6C2;
+}
+
+.ervaring h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #1F4E66;
+}
+
+.periode {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 2px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #F6F6ED;
+    border-radius: 20px;
+}
+
+.bedrijf {
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+/* Opleidingstabel */
+.blok th {
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.blok td:first-child {
+    white-space: nowrap;  
+}
+
+
+.tags {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.tags li {
+    display: inline-block;
+    margin: 0 6px 8px 0;
+    padding: 4px 14px;
+    font-size: 15px;
+    background-color: #F6F6ED;
+    border: 1px solid #9DB6C2;
+    border-radius: 20px;
+}
+
+.tags-tech li {
+    color: #FFFFFF;
+    background-color: #1F4E66;
+    border-color: #1F4E66;
 }
 
 /* Contact */
@@ -217,20 +297,45 @@ img {
 }
 
 #formulier {
+    box-sizing: border-box;
     width: 50%;
+    margin: 50px auto 20px auto; 
+    padding: 40px;
+    border-radius: 20px;
 }
 
-#gegevens {
-    width: 30%;
-    margin-left: 12%;
-    margin-top: 25px;
+
+#formicoon {
+    display: inline-block;
+    vertical-align: middle;
+    width: 64px;
+    margin-right: 16px;
+    font-size: 30px;
+    line-height: 64px;
+    text-align: center;
+    color: #1F4E66;
+    background-color: #F6F6ED;
+    border-radius: 16px;
 }
 
-.label {
-    font-size: 16px;
+#formtitel {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#formtitel h2 {
+    font-size: 30px;
     font-weight: 600;
-    text-transform: uppercase;
-    margin-top: 30px;
+    line-height: 1.2;
+    color: #1F4E66;
+    margin: 0 0 4px 0;
+    padding-left: 0;
+    border-left: none;
+}
+
+#formtitel p {
+    font-style: italic;
+    margin: 0;
 }
 
 /* Tabellen */
@@ -254,39 +359,89 @@ th, td {
 }
 
 /* Formulier */
+form {
+    margin-top: 25px;
+}
+
 form label {
     display: block;
-    margin-top: 12px;
+    margin: 20px 0 6px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.verplicht {
+    color: #B3402A;
 }
 
 input, textarea {
     box-sizing: border-box;
     width: 100%;
-    padding: 8px;
+    padding: 14px 16px;
     font-family: Inter, Arial, sans-serif;
     font-size: 16px;
-    color: #2B6786;
-    border: 1px solid #2B6786;
+    color: #1F4E66;
+    background-color: #F6F6ED;
+    border: 1px solid #9DB6C2;
+    border-radius: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #4F7588;
 }
 
 input:focus, textarea:focus {
-   outline: 2px solid #F2B84B;
+    outline: none;
+    background-color: #FFFFFF;
+    border-color: #2B6786;
+    box-shadow: 0 0 0 4px rgba(242, 184, 75, 0.45);
 }
 
-input[type="submit"] {
-    width: auto;
-    margin-top: 15px;
-    padding: 10px 25px;
-    color: #FFFFFF;
-    background-color: #1F4E66;
-    border: none;
-    border-radius: 8px;
+
+form button {
+    margin-top: 28px;
+    padding: 14px 32px;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1F4E66;
+    background-color: #F2B84B;
+    border: 2px solid #1F4E66;
+    border-radius: 30px;
+    box-shadow: 0 5px 0 #1F4E66;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition: transform 0.15s, box-shadow 0.15s;
 }
 
-input[type="submit"]:hover {
-   background-color: #2B6786;
+form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #1F4E66;
+}
+
+form button:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 0 #1F4E66;
+}
+
+form button:focus {
+    outline: 2px solid #2B6786;
+    outline-offset: 4px;
+}
+
+
+form button span {
+    display: inline-block;
+    margin-left: 6px;
+    transition: transform 0.2s;
+}
+
+form button:hover span {
+    transform: translateX(6px);
 }
 
 /* Footer */
