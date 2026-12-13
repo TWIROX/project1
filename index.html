@@ -10,6 +10,7 @@
     <!-- PLACEHOLDER: maak je favicon op favicon.cc en bewaar het als images/favicon.ico -->
     <link rel="icon" type="image/x-icon" sizes="16x16" href="images/favicon.ico">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,26 +23,40 @@
     </nav>
 
     <main>
-        <div id="profiel">
-            <h1 id="naam">Tom Willemsen</h1>
+        <div id="hero">
             <img src="images/profielfoto.jpg" alt="Profielfoto van Tom Willemsen" id="profielfoto">
-        </div>
 
-        <div id="pitch">            
-            <p class="welkom">Welkom op mijn portfolio</p>
-            <h2>Van financieel analist naar developer.</h2>
-            <p>Zo zou ik mijn carri&egrave;re op een dag willen samenvatten. Vandaag combineer ik mijn analytische blik met mijn passie voor code om software te bouwen.</p>
+            <div id="pitch">
+                <p class="welkom">Welkom op mijn portfolio</p>
+                <h1 id="naam">Tom Willemsen</h1>
+                <h2>Van financieel analist naar developer.</h2>
+                <p>Zo zou ik mijn carri&egrave;re op een dag willen samenvatten. Vandaag combineer ik mijn analytische blik met mijn passie voor code om software te bouwen.</p>
+                <p class="voorstelling">Mijn interesse in IT en softwareontwikkeling startte in 2019, toen ik als Financieel Analist bij Reynaers Aluminium verantwoordelijk was voor een softwaretransitie. Na zes jaar bij Yuki, een modern Antwerps bedrijf gespecialiseerd in boekhoudsoftware, volg ik nu de avondopleiding Programmeren aan Thomas More.</p>
+                <p id="acties">
+                    <a href="projecten.html" class="knop knop-vol">Bekijk mijn projecten &rarr;</a>
+                    <a href="contact.html" class="knop">Contacteer mij</a>
+                </p>
+            </div>
         </div>
 
         <div id="kaarten">
             <a href="overmij.html" class="kaart">
-                <h2>Get to know me</h2>
+                <span class="material-icons" aria-hidden="true">person</span>
+                <h2>Over mij</h2>
+                <p>Mijn loopbaan, schaken en reizen.</p>
+                <span class="meer">Lees meer &rarr;</span>
             </a>
             <a href="projecten.html" class="kaart">
-                <h2>See my work</h2>
+                <span class="material-icons" aria-hidden="true">code</span>
+                <h2>Projecten</h2>
+                <p>Mijn huidige en toekomstige GitHub-projecten.</p>
+                <span class="meer">Bekijk &rarr;</span>
             </a>
-            <a href="contact.html" class="kaart">
-                <h2>Find me</h2>
+            <a href="cv.html" class="kaart">
+                <span class="material-icons" aria-hidden="true">description</span>
+                <h2>Curriculum Vitae</h2>
+                <p>Werkervaring, opleiding en skills.</p>
+                <span class="meer">Bekijk &rarr;</span>
             </a>
         </div>
     </main>
