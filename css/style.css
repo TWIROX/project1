@@ -63,6 +63,8 @@ a {
 }
 
 main {
+    box-sizing: border-box;
+    min-height: calc(100vh - 121px);  /* venster min navigatie (61px) en footer (60px): footer staat minstens onderaan */
     padding: 30px 50px;
 }
 
@@ -189,8 +191,82 @@ img {
 }
 
 /* Projecten */
-#projecttabel {
-    table-layout: fixed;
+#projecttabel th {
+    color: #FFFFFF;
+    background-color: #1F4E66;
+    border-bottom: none;
+}
+
+#projecttabel th:first-child {
+    width: 34%;
+    border-radius: 8px 0 0 8px;
+}
+
+#projecttabel th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+#projecttabel td {
+    padding: 18px 12px;
+    font-size: 16px;
+    border-bottom-color: #9DB6C2;
+    white-space: normal;
+    transition: background-color 0.2s;
+}
+
+#projecttabel tr:hover td {
+    background-color: #F6F6ED;
+}
+
+.projectnaam {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 18px;
+    color: #1F4E66;
+}
+
+.status {
+    display: inline-block;
+    padding: 3px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid #1F4E66;
+    border-radius: 20px;
+}
+
+.lopend {
+    background-color: #F2B84B;
+    color: #1F4E66;
+}
+
+.gepland {
+    background-color: #F6F6ED;
+    border-color: #9DB6C2;
+}
+
+.afgerond {
+    background-color: #1F4E66;
+    color: #FFFFFF;
+}
+
+/* Link naar GitHub als knop */
+.knop {
+    display: inline-block;
+    padding: 5px 16px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1F4E66;
+    text-decoration: none;
+    white-space: nowrap;
+    border: 2px solid #1F4E66;
+    border-radius: 20px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.knop:hover {
+    color: #FFFFFF;
+    background-color: #1F4E66;
 }
 
 /* CV */
